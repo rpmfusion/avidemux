@@ -17,7 +17,7 @@
 
 Name:           avidemux
 Version:        2.8.2
-Release:        14%{?commitdate:^git%{commitdate}.%{shortcommit0}}%{?dist}
+Release:        15%{?commitdate:^git%{commitdate}.%{shortcommit0}}%{?dist}
 Summary:        Graphical video editing and transcoding tool
 
 License:        GPLv2+
@@ -304,6 +304,9 @@ appstream-util validate-relax --nonet \
 
 
 %changelog
+* Fri Dec 18 2026 Leigh Scott <leigh123linux@gmail.com> - 2.8.2-15^git20260702.290ed57
+- Rebuild for x265
+
 * Fri Jul 31 2026 Leigh Scott <leigh123linux@gmail.com> - 2.8.2-14^git20260702.290ed57
 - Rebuild for new x265
 
